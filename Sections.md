@@ -1,0 +1,1 @@
+In this section, we'll talk about sections: a generalized version of what is known as the "Veteran" and "Events" section in other servers.
