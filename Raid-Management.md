@@ -1,0 +1,1 @@
+In this section, we will cover AFK checks, headcounts, and related options.
